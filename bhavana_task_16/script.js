@@ -2,31 +2,31 @@
 // Array of student objects
 let students = [
     {
-        name: "Rahul Sharma",
+        name: "Bhavana Singh",
         marks: 92,
         class: "10th",
         address: "Mumbai"
     },
     {
-        name: "Priya Singh",
+        name: "Govind Raina",
         marks: 88,
         class: "12th",
         address: "Pune"
     },
     {
-        name: "Amit Verma",
+        name: "Vishal Raina",
         marks: 76,
         class: "9th",
         address: "Delhi"
     },
     {
-        name: "Sneha Patel",
+        name: "Neha Singh",
         marks: 95,
         class: "11th",
         address: "Ahmedabad"
     },
     {
-        name: "Rohan Mehta",
+        name: "Bhavana Govind",
         marks: 81,
         class: "10th",
         address: "Jaipur"
